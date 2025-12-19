@@ -127,7 +127,6 @@ async function decode(subgroupStreamObject: VideoDecoder.SubgroupStreamObject, s
   if (meta.type === 'key') {
     waitingForKeyframe = false;
   }
-  
   const encodedVideoChunk = new EncodedVideoChunk({
     type: meta.type,
     timestamp: meta.timestamp,
